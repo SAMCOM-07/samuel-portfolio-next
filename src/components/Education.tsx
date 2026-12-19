@@ -39,7 +39,7 @@ const Education = () => {
 
           <div className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-lg bg-secondary/80 text-muted-foreground w-fit border border-border/50">
             <Calendar size={13} className="text-brand" />
-            <span>2021 — 2026 (500 Level)</span>
+            <span>2021 — 2026</span>
           </div>
         </div>
 

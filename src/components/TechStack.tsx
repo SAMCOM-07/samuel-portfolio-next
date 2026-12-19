@@ -52,7 +52,7 @@ export default function TechStack({ stacks, style = '' }: TechStackProps) {
             {/* Subtle glow on hover */}
             <div className="absolute inset-0 bg-brand/5 opacity-0 group-hover/tech:opacity-100 transition-opacity pointer-events-none" />
 
-            <div className="w-12 h-12 rounded-xl bg-secondary/70 p-2.5 flex items-center justify-center group-hover/tech:scale-110 group-hover/tech:bg-brand/10 transition-all duration-300 shrink-0 border border-border/40">
+            <div className="w-12 h-12 rounded-xl bg-secondary/70 p-2 flex items-center justify-center group-hover/tech:scale-110 group-hover/tech:bg-brand/10 transition-all duration-300 shrink-0 border border-border/40">
               <Image
                 src={stack.img}
                 alt={stack.name}
@@ -69,7 +69,7 @@ export default function TechStack({ stacks, style = '' }: TechStackProps) {
               {stack.documentation && (
                 <ExternalLink
                   size={10}
-                  className="text-muted-foreground opacity-0 group-hover/tech:opacity-100 transition-opacity"
+                  className="text-muted-foreground opacity-0 hidden group-hover/tech:block group-hover/tech:opacity-100 transition-opacity"
                 />
               )}
             </div>

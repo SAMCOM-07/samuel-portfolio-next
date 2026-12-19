@@ -23,9 +23,9 @@ export const HeroConsole = () => {
             <span>●</span>
             <span>SYSTEM INITIALIZED — ACTIVE SESSION</span>
           </div>
-          <div><span className="text-purple-400">role:</span> "Full-Stack Software Engineer"</div>
-          <div><span className="text-purple-400">location:</span> "Lagos, Nigeria (WAT / UTC+1)"</div>
-          <div><span className="text-purple-400">core_stack:</span> ["Next.js", "TypeScript", "React", "Node.js", "PostgreSQL", "TailwindCSS"]</div>
+          <div><span className="text-purpple">role:</span> "Full-Stack Software Engineer"</div>
+          <div><span className="text-purpple">location:</span> "Lagos, Nigeria (WAT / UTC+1)"</div>
+          <div><span className="text-purpple">core_stack:</span> ["Next.js", "TypeScript", "React", "Node.js", "PostgreSQL", "TailwindCSS"]</div>
           <div><span className="text-purple-400">status:</span> <span className="text-emerald-400">"Available for Full-time Roles & High-Impact Contracts"</span></div>
         </div>
       ),
@@ -223,7 +223,7 @@ export const HeroConsole = () => {
           <button
             type="button"
             onClick={handleCopyEmail}
-            className="text-[11px] text-muted-foreground hover:text-purple-400 flex items-center gap-1 px-2 py-0.5 rounded bg-secondary/50 border border-border/40 transition-colors"
+            className="text-[11px] hover:text-purple-400 flex items-center gap-1 px-2 py-0.5 rounded bg-secondary/50 border border-border/40 transition-colors"
             title="Copy email to clipboard"
           >
             {copied ? (
@@ -291,7 +291,7 @@ export const HeroConsole = () => {
             key={q.cmd}
             type="button"
             onClick={() => handleRunCommand(q.cmd)}
-            className="px-2 py-0.5 rounded-md bg-secondary/60 hover:bg-brand/20 hover:text-purple-300 text-muted-foreground border border-border/40 transition-all shrink-0 active:scale-95"
+            className="px-2 py-0.5 rounded-md bg-secondary/60 hover:bg-brand/20 hover:text-purple-300 border border-border/40 transition-all shrink-0 active:scale-95"
           >
             {q.label}
           </button>

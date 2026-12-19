@@ -54,7 +54,7 @@ const Experience = () => {
         {experiences.map((exp, idx) => (
           <motion.div key={exp.id} variants={itemVariants} className="relative pl-8 md:pl-16">
             {/* Glowing Timeline Node */}
-            <div className="absolute left-1 md:left-6 top-6 -translate-x-1/2 w-4 h-4 rounded-full bg-background border-2 border-brand shadow-sm flex items-center justify-center">
+            <div className="absolute left-3 md:left-8 top-6 -translate-x-1/2 w-4 h-4 rounded-full bg-background border-2 border-brand shadow-sm flex items-center justify-center">
               <div className="w-1.5 h-1.5 rounded-full bg-brand animate-ping" />
             </div>
 

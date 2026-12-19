@@ -60,7 +60,7 @@ export const About = ({ showMore }: { showMore?: string }) => {
           <Card className="h-full flex flex-col justify-between">
             <div className="space-y-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
               <p>
-                Hello! I&#39;m <strong className="text-foreground font-semibold">Samuel Shonde</strong>, a Full-Stack Software Engineer based in Nigeria. I specialize in building resilient, high-performance web applications using <strong className="text-foreground font-semibold">Next.js (App Router), React 19, TypeScript, Node.js, Express, and PostgreSQL</strong>.
+                Hello, I&#39;m <strong className="text-foreground font-semibold">Samuel Shonde</strong>, a Full-Stack Software Engineer based in Nigeria. I specialize in building resilient, high-performance web applications using <strong className="text-foreground font-semibold">Next.js (App Router), React 19, TypeScript, Node.js, Express, and PostgreSQL</strong>.
               </p>
               <p>
                 My approach to software engineering centers on maintainability and speed: writing modular type-safe code, optimizing Core Web Vitals, and designing intuitive user experiences that simplify complex operational workflows.

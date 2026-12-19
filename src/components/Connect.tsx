@@ -20,8 +20,8 @@ const Connect = () => {
     {
       icon: <Mail size={18} />,
       title: 'Email',
-      href: 'mailto:shondesamuel07@gmail.com',
-      description: 'shondesamuel07@gmail.com',
+      href: 'mailto:samuelshonde07@gmail.com',
+      description: 'samuelshonde07@gmail.com',
       tag: 'Direct',
     },
     {
@@ -89,7 +89,7 @@ const Connect = () => {
           ) : (
             <>
               <Copy size={13} className="text-brand" />
-              <span>Copy Email</span>
+              <span className='whitespace-nowrap'>Copy Email</span>
             </>
           )}
         </button>
