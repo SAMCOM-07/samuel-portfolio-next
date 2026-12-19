@@ -45,6 +45,18 @@ export interface Service {
   description: string;
 }
 
+export interface Experience {
+  id: number;
+  role: string;
+  company: string;
+  companyUrl?: string;
+  location: string;
+  period: string;
+  current: boolean;
+  description: string[];
+  skills: string[];
+}
+
 // tech stacks
 
 export const stackData: Stack[] = [
@@ -125,6 +137,12 @@ export const stackData: Stack[] = [
     img: "/stack-images/shadcn-logo.png",
     category: "frontend",
     documentation: "https://ui.shadcn.com",
+  },
+  {
+    name: "Tanstack Query",
+    img: "/stack-images/tanstack-query-logo.avif",
+    category: "frontend",
+    documentation: "https:tanstack.com/query/latestom",
   },
   {
     name: "Vite",
@@ -840,5 +858,65 @@ export const services: Service[] = [
     icon: "🚀",
     description:
       "I love collaborating with teams, agencies, and startups, helping transform ideas into real-world digital products.",
+  },
+];
+
+// experience data
+export const experiences: Experience[] = [
+  {
+    id: 1,
+    role: "Frontend Developer",
+    company: "Hoste Technology",
+    companyUrl: "https://bookhostes.com",
+    location: "Remote",
+    period: "July, 2026 - Present",
+    current: true,
+    description: [
+      "Architecting and building responsive admin dashboard interfaces with Next.js, React, and TypeScript.",
+      "Collaborating closely with backend engineers to integrate RESTful APIs and handle complex state management.",
+      "Partnering with the UI/UX design team to translate Figma prototypes into accessible, pixel-perfect, and high-performance components.",
+      "Optimizing client-side rendering speed, reducing load times, and enhancing real-time data table visualizations.",
+    ],
+    skills: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "TanstackQuery", "API Integration", "UI/UX Design Systems"],
+  },
+  {
+    id: 2,
+    role: "Frontend Developer Intern",
+    company: "Codveda Technologies",
+    companyUrl: "https://codveda.com",
+    location: "Remote",
+    period: "April, 2026 - May, 2026",
+    current: false,
+    description: [
+      "Built responsive web interfaces with React, Next.js, and TypeScript.",
+      "Developed reusable UI components to keep interfaces consistent across pages.",
+      "Integrated APIs and managed client-side state to support interactive features.",
+      "Implemented form validation and authentication flows.",
+    ],
+    skills: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "API Integration",
+      "State Management",
+      "Form Validation",
+      "Performance Optimization"
+    ],
+  },
+  {
+    id: 3,
+    role: "Freelance Full-Stack Developer",
+    company: "Self-Employed / Fiverr",
+    companyUrl: "https://samuel.mevads.dev",
+    location: "Remote",
+    period: "2024 - Present",
+    current: true,
+    description: [
+      "Delivered custom web applications and full-stack solutions for global clients across various industries.",
+      "Engineered SEO-optimized landing pages, e-commerce storefronts, and dynamic web portals.",
+      "Provided end-to-end delivery including database setup, payment gateway integrations, and Vercel/Netlify deployments.",
+    ],
+    skills: ["Full-Stack Development", "Next.js", "Node.js", "Tailwind CSS", "PostgreSQL", "WordPress"],
   },
 ];
