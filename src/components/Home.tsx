@@ -60,10 +60,10 @@ const Home = () => {
             {/* Primary Headline & Identity */}
             <motion.h1
               variants={fadeUp}
-              className="text-4xl sm:text-5xl lg:text-6xl xl:text-[4rem] font-extrabold tracking-tight leading-[1.08] text-left"
+              className="text-4xl sm:text-5xl lg:text-6xl xl:text-[4rem] font-extrabold leading-[1.08] text-left"
             >
-              I build Softwares that help businesses grow {' '}
-              <span className="brand-gradient-text">and solve problems.</span>
+              I build web applications that simplify workflows {' '}
+              <span className="brand-gradient-text">and help businesses grow.</span>
             </motion.h1>
 
             {/* Narrative & Value Proposition */}

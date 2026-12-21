@@ -1,4 +1,5 @@
 import OpenAI from "openai";
+import { CONTACT_EMAIL } from "@/lib/env";
 
 // Comprehensive Local Knowledge Engine for instant, reliable fallback
 function getLocalKnowledgeReply(userQuery: string): string {
@@ -98,7 +99,7 @@ Explore all 12 projects in the [Projects Archive](/projects)!`;
   if (/hire|contact|email|phone|whatsapp|reach|call|rate|freelance|available|job|interview/i.test(query)) {
     return `### 📬 Get in Touch with Samuel:
 
-- **Email:** [samuelshonde07@gmail.com](mailto:samuelshonde07@gmail.com)
+- **Email:** [${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL})
 - **LinkedIn:** [linkedin.com/in/samuelshonde](https://www.linkedin.com/in/samuelshonde)
 - **GitHub:** [github.com/SAMCOM-07](https://github.com/SAMCOM-07)
 - **WhatsApp:** [+234 906 187 3560](https://wa.me/+2349061873560)
@@ -165,7 +166,7 @@ Knowledge Base:
   4. Savora: Restaurant menu & reservation system with Framer Motion animations.
   5. GitHub Profile Checker: Analytics tool with GitHub API & data visualizations.
 - Contact Channels:
-  - Email: samuelshonde07@gmail.com
+  - Email: ${CONTACT_EMAIL}
   - LinkedIn: https://www.linkedin.com/in/samuelshonde
   - GitHub: https://github.com/SAMCOM-07
   - WhatsApp: +234 906 187 3560

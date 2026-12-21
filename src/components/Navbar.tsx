@@ -35,7 +35,7 @@ const Navbar = () => {
             <span className="font-bold text-sm tracking-tight text-foreground group-hover:text-brand transition-colors">
               Samuel Shonde
             </span>
-            <span className="text-[11px] text-muted-foreground hidden sm:inline leading-none font-medium">
+            <span className="text-[11px] text-muted-foreground inline leading-none font-medium">
               Software Engineer
             </span>
           </div>

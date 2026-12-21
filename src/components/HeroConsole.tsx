@@ -3,6 +3,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Terminal, CornerDownLeft, Sparkles, Copy, Check } from 'lucide-react';
 import Link from 'next/link';
+import { CONTACT_EMAIL } from '@/lib/env';
 
 interface CommandLog {
   id: string;
@@ -32,10 +33,22 @@ export const HeroConsole = () => {
     },
   ]);
 
-  const endRef = useRef<HTMLDivElement>(null);
+  const terminalBodyRef = useRef<HTMLDivElement>(null);
+  const hasMountedRef = useRef(false);
 
   useEffect(() => {
-    endRef.current?.scrollIntoView({ behavior: 'smooth' });
+    if (!hasMountedRef.current) {
+      hasMountedRef.current = true;
+      return;
+    }
+
+    const container = terminalBodyRef.current;
+    if (container) {
+      container.scrollTo({
+        top: container.scrollHeight,
+        behavior: 'smooth',
+      });
+    }
   }, [history]);
 
   const quickCommands = [
@@ -171,7 +184,7 @@ export const HeroConsole = () => {
         output = (
           <div className="space-y-1.5 text-xs font-mono">
             <div className="text-emerald-400 font-semibold">Direct Communication Channels:</div>
-            <div>Email: <a href="mailto:shondesamuel07@gmail.com" className="text-purple-400 underline">shondesamuel07@gmail.com</a></div>
+            <div>Email: <a href={`mailto:${CONTACT_EMAIL}`} className="text-purple-400 underline">{CONTACT_EMAIL}</a></div>
             <div>LinkedIn: <a href="https://www.linkedin.com/in/samuelshonde" target="_blank" rel="noreferrer" className="text-purple-400 underline">in/samuelshonde</a></div>
             <div>GitHub: <a href="https://github.com/SAMCOM-07" target="_blank" rel="noreferrer" className="text-purple-400 underline">github.com/SAMCOM-07</a></div>
             <div>Twitter: <a href="https://x.com/SammyShowed" target="_blank" rel="noreferrer" className="text-purple-400 underline">@SammyShowed</a></div>
@@ -200,7 +213,7 @@ export const HeroConsole = () => {
   };
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText('shondesamuel07@gmail.com');
+    navigator.clipboard.writeText(CONTACT_EMAIL);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -242,7 +255,10 @@ export const HeroConsole = () => {
       </div>
 
       {/* Terminal Body */}
-      <div className="p-4 sm:p-5 max-h-[300px] overflow-y-auto space-y-4 scrollbar">
+      <div
+        ref={terminalBodyRef}
+        className="p-4 sm:p-5 max-h-[300px] overflow-y-auto space-y-4 scrollbar"
+      >
         {history.map((item) => (
           <div key={item.id} className="space-y-1.5">
             <div className="flex items-center gap-2 text-xs text-muted-foreground">
@@ -252,7 +268,6 @@ export const HeroConsole = () => {
             <div className="pl-4">{item.output}</div>
           </div>
         ))}
-        <div ref={endRef} />
       </div>
 
       {/* Interactive Input Line */}

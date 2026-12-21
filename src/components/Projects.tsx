@@ -251,7 +251,7 @@ export const ProjectComponent = ({
                   </div>
 
                   {/* Card Footer Actions */}
-                  <div className="p-5 pt-0 flex items-center justify-between gap-2 border-t border-border/40 mt-4 text-xs font-semibold">
+                  <div className="p-3 pt- flex items-center justify-between gap-2 border-t border-border/40 mt-4 text-xs font-semibold">
                     <div className="flex items-center gap-2">
                       {project.liveUrl && (
                         <Link

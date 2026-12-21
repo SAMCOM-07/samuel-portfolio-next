@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { Clock, Github, Linkedin, Mail, MapPin, MessageSquare, Copy, Check } from 'lucide-react';
 import { FaXTwitter, FaWhatsapp } from 'react-icons/fa6';
 import Link from 'next/link';
+import { CONTACT_EMAIL } from '@/lib/env';
 
 interface ConnectItem {
   icon: React.ReactNode;
@@ -20,8 +21,8 @@ const Connect = () => {
     {
       icon: <Mail size={18} />,
       title: 'Email',
-      href: 'mailto:samuelshonde07@gmail.com',
-      description: 'samuelshonde07@gmail.com',
+      href: `mailto:${CONTACT_EMAIL}`,
+      description: CONTACT_EMAIL,
       tag: 'Direct',
     },
     {
@@ -55,7 +56,7 @@ const Connect = () => {
   ];
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText('shondesamuel07@gmail.com');
+    navigator.clipboard.writeText(CONTACT_EMAIL);
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
@@ -84,7 +85,7 @@ const Connect = () => {
           {copied ? (
             <>
               <Check size={13} className="text-emerald-400" />
-              <span className="text-emerald-400">Email Copied!</span>
+              <span className="text-emerald-400 whitespace-nowrap">Email Copied!</span>
             </>
           ) : (
             <>

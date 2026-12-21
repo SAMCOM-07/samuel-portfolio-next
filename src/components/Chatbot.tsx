@@ -112,7 +112,7 @@ export default function ChatBot() {
         type="button"
         onClick={() => setIsChatOpen((prev) => !prev)}
         aria-label={isChatOpen ? 'Close chat assistant' : 'Open AI assistant'}
-        className={`fixed bottom-20 md:bottom-6 right-5 md:right-6 w-12 h-12 rounded-full bg-gradient-to-tr from-purple-600 to-purple-500 hover:from-purple-500 hover:to-purple-400 text-white shadow-xl shadow-purple-900/40 flex items-center justify-center hover:scale-105 active:scale-95 transition-all duration-200 z-50 ${
+        className={`fixed bottom-5 right-5 w-12 h-12 rounded-full bg-gradient-to-tr from-purple-600 to-purple-500 hover:from-purple-500 hover:to-purple-400 text-white shadow-xl shadow-purple-900/40 flex items-center justify-center hover:scale-105 active:scale-95 transition-all duration-200 z-50 ${
           !isChatOpen ? 'badge-glow' : ''
         }`}
         whileHover={{ scale: 1.08 }}
