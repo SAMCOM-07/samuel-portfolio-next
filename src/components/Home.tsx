@@ -60,7 +60,7 @@ const Home = () => {
             {/* Primary Headline & Identity */}
             <motion.h1
               variants={fadeUp}
-              className="text-4xl sm:text-5xl lg:text-6xl xl:text-[4rem] font-extrabold leading-[1.08] text-left"
+              className="text-4xl sm:text-5xl xl:text-[3.5rem] font-extrabold leading-[1.08] text-left"
             >
               I build web applications that simplify workflows {' '}
               <span className="brand-gradient-text">and help businesses grow.</span>
@@ -88,7 +88,7 @@ const Home = () => {
               </Link>
 
               <Link
-                href="/Shonde-Samuel-Ifeoluwa-Resume.pdf"
+                href="/Shonde_Samuel_Ifeoluwa_Resume.pdf"
                 target="_blank"
                 download
                 className="px-5 py-3 rounded-full bg-secondary/80 hover:bg-secondary text-foreground font-semibold text-xs sm:text-sm border border-border/80 active:scale-95 transition-all flex items-center gap-2 shadow-xs"
